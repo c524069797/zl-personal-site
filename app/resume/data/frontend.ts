@@ -1,5 +1,11 @@
 import type { ResumeData } from "./types";
-import { DEDUP_WORKFLOW, EMPLOYMENT_DATE, FILE_RESTORE_WORKFLOW, OTHER_WORKS } from "./shared";
+import {
+  DEDUP_WORKFLOW,
+  EMPLOYMENT_DATE,
+  FILE_RESTORE_WORKFLOW,
+  JIALI_PROJECTS,
+  OTHER_WORKS,
+} from "./shared";
 
 /** AI 应用 Web 版：投 Web 开发工程师（AI 方向） */
 export const frontendResume: ResumeData = {
@@ -110,6 +116,7 @@ export const frontendResume: ResumeData = {
   ],
 
   projects: [
+    ...JIALI_PROJECTS,
     {
       title: "鼎甲迪备备份恢复系统",
       stack: "Vue 3 / TypeScript / WebSocket / Vue 自定义网格布局 / ECharts",

@@ -1,5 +1,11 @@
 import type { ResumeData } from "./types";
-import { DEDUP_WORKFLOW, EMPLOYMENT_DATE, FILE_RESTORE_WORKFLOW, OTHER_WORKS } from "./shared";
+import {
+  DEDUP_WORKFLOW,
+  EMPLOYMENT_DATE,
+  FILE_RESTORE_WORKFLOW,
+  JIALI_PROJECTS,
+  OTHER_WORKS,
+} from "./shared";
 
 /** AI 全栈版：投 AI Agent / AI 全栈 / 小团队一人多岗 */
 export const fullstackResume: ResumeData = {
@@ -99,6 +105,7 @@ export const fullstackResume: ResumeData = {
   ],
 
   projects: [
+    ...JIALI_PROJECTS,
     {
       title: "鼎甲迪备备份恢复系统",
       stack: "Vue 3 / TypeScript / WebSocket",

@@ -38,47 +38,47 @@ export const englishResume: ResumeData = {
   projects: [
     {
       title: "Automotive Quotation & Functional Safety Assistant (Jiali)",
-      stack: "Python / Flask / LangGraph / Pydantic AI / FAISS / Ollama (qwen3.8:27b) / Vue 3 / TypeScript / Element Plus / SQLite / Socket.IO",
-      desc: "An engineering platform for automotive LED lighting hardware quotation and ISO 26262 functional safety documentation, covering SOR/FSR parsing, BOM costing, system block diagram generation, traceability, and compliance package export.",
+      stack: "Python / Flask / LangGraph / Pydantic AI / FAISS / Ollama (qwen3.8:27b) / SQLite / Socket.IO",
+      desc: "An AI engineering backend for automotive LED lighting quotation and ISO 26262 functional safety compliance, covering SOR/FSR parsing, hardware costing, system block diagram generation, traceability, and compliance package export.",
       bullets: [
         {
-          label: "SOR RAG parsing & fault tolerance",
-          text: "Indexed customer SOR documents in FAISS and ran targeted Top-3 retrieval across 7 business dimensions with cross-category deduplication. Extracted structured JSON via intranet qwen3.8:27b (temperature=0) with source citations, stabilized by 3-layer JSON repair and whitelist matching.",
+          label: "SOR RAG parsing & structured fault tolerance",
+          text: "Indexed customer SOR documents in FAISS and ran targeted retrieval across 7 business dimensions with deduplication. Extracted structured fields via zero-temperature LLM with source citations, stabilized by fence stripping, state-machine JSON repair, and whitelist matching.",
         },
         {
-          label: "Hybrid quotation pipeline",
-          text: "Separated deterministic costing from LLM generation: Python rules query SQLite (555 IC modules, 213 selection rules, 496 LEDs, 546 connectors) for chapters 1–6 and 8–9, while LangGraph and Pydantic AI (24 domain tools) generate chapter 7 block diagrams streamed over Socket.IO across 144 archived tasks.",
+          label: "Hybrid rule engine & LLM quotation architecture",
+          text: "Decoupled deterministic costing from semantic generation: Python rules query the component database for hardware selection, thermal analysis, and 100% auditable BOM pricing, while LangGraph and Pydantic AI with domain tools generate system block diagrams streamed over Socket.IO.",
         },
         {
-          label: "ISO 26262 workbench & modularization",
-          text: "Built FSR→TSR→FMEA/DFA/HSI/BOM→test traceability, 5 dynamic RBAC permissions, and one-click export of 18-folder Part4–6/Part8 compliance packages; split 58 backend modules (131 routes) and a 4,212-line Vue view into modular components, and batch-imported 99 custom Python/CAPL/C test scripts.",
+          label: "ISO 26262 traceability & backend modularization",
+          text: "Built the FSR→TSR→FMEA/DFA/HSI/BOM→test script data model and traceability pipeline with dynamic RBAC, transactional audit logging, and one-click OEM compliance package export; modularized core backend packages and enabled batch test script generation.",
         },
         {
-          label: "Compact workbench & AI observability",
-          text: "Refactored the legacy quotation page into a 4-tab collapsible Vue 3 workspace, cutting initial report height from 37,273px to 736px (-98%) with 13 unit tests and 16 Playwright E2E checks; shipped an admin-only AI metrics dashboard with independent backend authorization.",
+          label: "AI observability & evaluation framework",
+          text: "Designed role-protected AI metrics APIs and structured telemetry covering token usage, retrieval Recall@K, and task success rate to support multi-model switching and retrieval iteration.",
         },
       ],
     },
     {
       title: "Jiali Code Review Agent (Jiali)",
-      stack: "Python (stdlib only) / Ollama (qwen3.8:27b, 262K) / MCP / Gitea Actions / WeCom Webhook",
-      desc: "An automated static review agent for embedded automotive C drivers, evaluating commits against a 112-item engineering checklist and domain knowledge base with line-verified evidence across CLI, Shell, MCP, and Gitea CI.",
+      stack: "Python / Ollama (qwen3.8:27b) / OpenAI-Compatible Multi-Model API / MCP / Gitea Actions / WeCom Webhook",
+      desc: "An automated static code review agent for embedded automotive C drivers, combining a 112-item engineering checklist and domain knowledge base to produce line-verified reports across CLI, MCP, and Gitea CI.",
       bullets: [
         {
+          label: "Multi-model routing & cross-review architecture",
+          text: "Encapsulated a unified OpenAI-compatible model layer defaulting to intranet qwen3.8:27b for data privacy, while supporting risk-based routing to higher-tier models for cross-verification to reduce false positives and missed defects in complex timing logic.",
+        },
+        {
           label: "Dynamic context budget & adaptive batching",
-          text: "Auto-probed the 262,144-token Ollama window with a 1.00 local-to-server token estimation ratio; adaptive auto batching sped up ≤300-line commits by ~30% (466.6s to 327.2s) over fixed-56 batching, backed by line-number anti-hallucination checks, resume support, and 48 regression tests.",
+          text: "Auto-probed the 262K context window with accurate token budgeting for adaptive batching and timeout downscaling; sped up small diffs by ~30% and kept ≤5,000-line commits timeout-free, backed by line-number anti-hallucination checks and resume support.",
         },
         {
           label: "Consistency governance & static prefiltering",
-          text: "Combined auto batching, first-turn json_mode, low reasoning effort, and static prefiltering (8 inapplicable module classes + 22 bench-verification rules); raised repeat consistency on 1,024-line commits from 81.2% to 100.0% (112/112), cut reviewed items from 112 to 72, lowered latency by ~20% (434s), and halved peak output tokens (25,088 to 13,189) with zero false negatives.",
+          text: "Combined low reasoning effort, first-turn JSON constraints, and static prefiltering to raise repeat consistency on 1,000-line commits from 81.2% to 100%, cutting reviewed items by ~35%, latency by ~20%, and peak output tokens in half with zero false negatives.",
         },
         {
-          label: "Multi-round stress testing & ablation",
-          text: "Ran 4 comparative and ablation rounds across 520–8,000-line diffs and a full 90-file driver repo; verified a stable ceiling of ≤5,000 lines (0 timeouts, 434–464s) and 100.0% repeatability on the 90-file repo versus 84.8% for fixed-56 batching.",
-        },
-        {
-          label: "Multi-entry orchestration & WeCom delivery",
-          text: "Unified CLI, MCP Server, Shell, and Gitea CI orchestration with driver diff filtering and dual WeCom markdown_v2 notifications delivered in 220ms, supported by an internal domain glossary for uncommented embedded code.",
+          label: "CI automation & domain disambiguation",
+          text: "Unified CLI, MCP Server, and Gitea Actions orchestration with driver diff filtering, online report archiving, and dual WeCom notifications (220ms delivery), supported by an internal glossary and pre-check hooks for static analyzers.",
         },
       ],
     },

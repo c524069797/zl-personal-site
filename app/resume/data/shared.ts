@@ -1,4 +1,21 @@
-import type { Bullet, OtherWork, ProjectEntry } from "./types";
+import type { Bullet, ExperienceEntry, OtherWork, ProjectEntry } from "./types";
+
+export const JIALI_EXPERIENCE: ExperienceEntry = {
+  company: "浙江嘉利（丽水）工业股份有限公司",
+  date: "2026.10 - 至今",
+  role: "AI Agent 开发工程师",
+  desc: "负责汽车车灯研发场景的 AI 工程应用与 Agent 系统建设，涵盖硬件方案报价、ISO 26262 功能安全合规助手及嵌入式 C 驱动自动化代码评审 Agent 的架构设计与落地。",
+  bullets: [
+    {
+      label: "AI 报价与功能安全助手",
+      text: "负责客户需求文档（SOR/FSR）RAG 解析与结构化容错、规则引擎与 LLM 混合核价架构、系统原理框图生成，以及 ISO 26262 合规追溯链路与标准文档包导出；设计独立鉴权的 AI 可观测性与评测指标体系。",
+    },
+    {
+      label: "嵌入式代码 Review Agent",
+      text: "主导面向车灯 C 驱动的自动化代码静态评审 Agent，落地多模型协同路由、动态上下文分批、一致性治理与静态前置预筛，统一 CLI、MCP Server 与 Gitea CI 入口并接入企业微信通知闭环。",
+    },
+  ],
+};
 
 export const JIALI_PROJECTS: ProjectEntry[] = [
   {

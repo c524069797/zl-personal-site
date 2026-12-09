@@ -4,7 +4,7 @@ export const englishResume: ResumeData = {
   tabLabel: "AI Full Stack",
   role: "Full-Stack AI Engineer",
   meta: "Enterprise software, AI applications, and workflow tools",
-  summary: "I build web applications and backend services for engineering and operations teams. My work has focused on enterprise backup and recovery, licensing, and internal support tools.",
+  summary: "I build AI agent workflows, backend services, and web applications for engineering and operations teams. My work covers automotive quotation and functional safety tools, automated embedded C code review, enterprise backup and recovery, and internal customer support agents.",
   advantage: "I work across requirements, implementation, integration, and testing.",
   skillGroups: [
     {
@@ -24,6 +24,22 @@ export const englishResume: ResumeData = {
     },
   ],
   experience: [
+    {
+      company: "Zhejiang Jiali (Lishui) Industrial Co., Ltd.",
+      date: "Oct 2026 - Present",
+      role: "AI Agent Engineer",
+      desc: "Build AI engineering applications and agent systems for automotive lighting R&D, covering hardware quotation, ISO 26262 functional safety compliance, and automated embedded C driver code review.",
+      bullets: [
+        {
+          label: "Quotation & functional safety assistant",
+          text: "Built SOR/FSR RAG parsing with structured fault tolerance, hybrid rule-engine and LLM BOM costing, system block diagram generation, ISO 26262 traceability, and AI observability metrics.",
+        },
+        {
+          label: "Embedded code review agent",
+          text: "Led an automated static review agent for automotive C drivers with multi-model routing, adaptive context batching, consistency governance, and Gitea CI / WeCom notification workflows.",
+        },
+      ],
+    },
     {
       company: "Guangzhou Scutech Computer Technology Co., Ltd.",
       date: "Jul 2021 - Jun 2026",
@@ -92,21 +108,32 @@ export const englishResume: ResumeData = {
       ],
     },
     {
+      title: "Intelligent OA & Customer Support Agent",
+      href: "https://github.com/c524069797/enterprise-agent-platform",
+      stack: "React / Java Spring Boot / Python FastAPI / LangGraph / RAG / MySQL / Redis / RabbitMQ / Qdrant",
+      desc: "Internal system for licensing, approvals, and after-sales support, with a production customer support agent and an extended platform for approval workflows, GraphRAG, and dual backends.",
+      bullets: [
+        {
+          label: "Licensing & workflow backend",
+          text: "Implemented license generation, renewal, and approval state machines with optimistic locking, idempotent keys, RabbitMQ event decoupling, local outbox, and daily reconciliation, reducing repetitive configuration time by over 80%.",
+        },
+        {
+          label: "RAG support & agent orchestration",
+          text: "Indexed product docs, historical tickets, wikis, and SOPs with read-only business APIs; orchestrated retrieval, tool calling, SSE streaming, citations, and human handoff via LangGraph.",
+        },
+        {
+          label: "Production impact",
+          text: "Adopted by after-sales and technical support teams, covering over 80% of high-frequency inquiries, cutting response time from minutes to seconds, and reducing repetitive tickets by ~30%.",
+        },
+      ],
+    },
+    {
       title: "BackupPilot",
       stack: "React / TypeScript / Python / LangGraph / MCP",
       desc: "A project that lets operators start and check backup jobs using plain language.",
       bullets: [
         { label: "Task flow", text: "Used LangGraph to plan actions, call backup tools, and check results. Restore requests pause for approval before they run." },
         { label: "Integration", text: "Connected the workflow to a local engine and an enterprise backup API. The web interface shows progress, results, and errors." },
-      ],
-    },
-    {
-      title: "LLM Gateway",
-      href: "https://github.com/c524069797/llm-gateway-java",
-      stack: "Java 21 / Spring Boot / Resilience4j / Redis",
-      desc: "An OpenAI-compatible API for sending requests to different model providers.",
-      bullets: [
-        { label: "Request handling", text: "Routes requests, falls back to another provider on failure, and caches suitable responses. Includes API key checks, rate limits, and a record of usage." },
       ],
     },
   ],

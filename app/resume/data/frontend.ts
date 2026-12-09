@@ -3,8 +3,10 @@ import {
   DEDUP_WORKFLOW,
   EMPLOYMENT_DATE,
   FILE_RESTORE_WORKFLOW,
+  JIALI_EXPERIENCE,
   JIALI_PROJECTS,
   OTHER_WORKS,
+  WEB_SDK_EXTENSION,
 } from "./shared";
 
 /** AI 应用 Web 版：投 Web 开发工程师（AI 方向） */
@@ -81,6 +83,7 @@ export const frontendResume: ResumeData = {
   ],
 
   experience: [
+    JIALI_EXPERIENCE,
     {
       company: "广州鼎甲计算机科技有限公司",
       date: EMPLOYMENT_DATE,
@@ -143,6 +146,35 @@ export const frontendResume: ResumeData = {
       ],
     },
     {
+      title: "智能OA&客服系统",
+      href: "https://github.com/c524069797/enterprise-agent-platform",
+      stack: "React / Java Spring Boot / Python FastAPI / LangGraph / RAG / MySQL / Redis / RabbitMQ",
+      desc: "公司内部系统覆盖许可证、审批与售后支持，智能客服已接入日常工作；Agent 审批、GraphRAG 与双后端作为扩展验证能力",
+      bullets: [
+        {
+          label: "Web 前端与业务交互",
+          text: "使用 React / TypeScript 完成许可证配置表单、审批列表与详情页面，处理字段联动、表单校验、筛选分页和权限控制；在客服页面展示 SSE 流式回答、引用来源与转人工入口，结合加载、错误和重试状态完成接口联调。",
+        },
+        {
+          label: "业务管理与对话工作台",
+          text: "使用 React 实现许可证配置、审批、出货及智能客服页面；对话界面支持流式回答、来源引用、业务状态查询与转人工，重复配置时间降低 80% 以上。",
+        },
+        {
+          label: "知识与业务数据接入",
+          text: "将产品文档、历史工单、Wiki 与 SOP 构建为可检索知识库；主系统通过只读聚合 API 提供申请、审批和工单状态，支持审批解释、报错诊断与进度查询。",
+        },
+        {
+          label: "Agent 能力扩展",
+          text: "在扩展平台中实现岗位 Agent 可见范围、人工审批交互与检索证据展示，通过 Playwright 验证页面和 API 契约；后端基于 LangGraph 编排检索与工具调用。",
+        },
+        {
+          label: "落地成效",
+          text: "内部智能客服已接入售后、技术支持团队日常工作，覆盖 80% 以上高频咨询场景，平均响应从分钟级降至秒级，重复工单减少约 30%。",
+        },
+        WEB_SDK_EXTENSION,
+      ],
+    },
+    {
       title: "BackupPilot 智能备份助手",
       stack: "React / TypeScript / Python / LangGraph / Pydantic v2 / MCP / SQLite / zstd / Typer",
       desc: "自然语言驱动的备份 / 恢复与企业运维智能体，已接入企业备份平台，支持本地离线运行",
@@ -166,30 +198,6 @@ export const frontendResume: ResumeData = {
         {
           label: "性能与验证",
           text: "1GB 数据首备吞吐 84 MB/s、去重压缩 4.8x，修改 1% 数据后增量备份耗时 0.7s，加密开销约 5%；通过平台后端的 HTTP 接口验证备份、恢复与巡检流程。",
-        },
-      ],
-    },
-    {
-      title: "LLM Gateway 模型接入网关",
-      href: "https://github.com/c524069797/llm-gateway-java",
-      stack: "Java 21（虚拟线程）/ Spring Boot 3.5 / Resilience4j / Redis",
-      desc: "统一模型接入层｜对业务暴露 OpenAI 兼容接口，业务侧改一个 base_url 即接入，通过配置切换模型",
-      bullets: [
-        {
-          label: "模型路由与缓存",
-          text: "根据熔断状态、成本和近期延迟选择供应商，请求失败时沿降级链切换；SSE 请求以首个 chunk 确认供应商，首包前失败继续降级。语义缓存结合归一化精确匹配与相似度匹配，使用 TTL / LRU 淘汰，命中后直接返回缓存响应。",
-        },
-        {
-          label: "鉴权与限流",
-          text: "通过 API key 鉴权，使用 RPM 令牌桶与 TPM 分钟窗口限流；Redis Lua 脚本原子执行额度补充、判断和扣减。限流组件提供内存与 Redis 实现，启动时根据 Redis 可用性选择。",
-        },
-        {
-          label: "计费与对账",
-          text: "请求流水与账本分别记录，通过 Redis Stream consumer group 与 ACK 异步投递计费事件；以 requestId 唯一约束实现消费幂等，对账任务识别漏账与孤账后补偿重发。",
-        },
-        {
-          label: "性能与验证",
-          text: "缓存命中耗时从 35ms 降至 2.8ms，降低 92%；通过自动化脚本验证熔断、降级、恢复、限流、缓存命中与计费事件补偿。",
         },
       ],
     },

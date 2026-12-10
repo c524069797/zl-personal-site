@@ -45,8 +45,8 @@ export const JIALI_PROJECTS: ProjectEntry[] = [
   {
     title: "嘉利代码 Review Agent（嘉利股份）",
     stack:
-      "Python / Ollama（qwen3.8:27b） / OpenAI 兼容多模型接口 / MCP / Gitea Actions / 企业微信 Webhook",
-    desc: "面向嵌入式车灯 C 驱动的自动化代码静态评审 Agent，结合 112 条企业避坑 Checklist 与领域知识库，输出带源码行号证据的评审报告并推送企业微信，统一复用在 CLI、MCP 与 Gitea CI 入口。",
+      "Electron / Python / Ollama（qwen3.8:27b） / OpenAI 兼容多模型接口 / MCP / Gitea Actions / 企业微信 Webhook",
+    desc: "基于 Electron 交付跨平台桌面工具，支持在 Windows 上评审车灯嵌入式 C 驱动代码。结合 112 条内部检查规则与领域知识库生成带源码行号的评审报告，并提供 CLI、MCP 和 Gitea CI 入口。",
     bullets: [
       {
         label: "多模型协同与路由评审架构",
@@ -78,10 +78,50 @@ export const FILE_RESTORE_WORKFLOW: Bullet = {
   text: "负责文件恢复业务流程与后台接口联调，覆盖恢复点选择、文件筛选、目标路径和覆盖选项配置、恢复任务创建及进度跟踪；协助核对参数、处理失败信息，并配合检查恢复文件与结果。",
 };
 
-/** 企业 Agent 独立 Python 版本中的后续实践，与任职经历分开标注。 */
-export const WEB_SDK_EXTENSION: Bullet = {
-  label: "Web SDK 埋点扩展（2026.10）",
-  text: "在企业 Agent 独立 Python 版本中补充 Web SDK，使用异步加载与初始化前队列接入问答埋点；通过单例初始化、事件/业务动作 ID 和服务端唯一约束处理重复上报，结合批量发送、指数退避、ACK 确认与页面离开时的 keepalive 发送处理网络异常。",
+export const SCUTECH_AI_DELIVERY: Bullet = {
+  label: "企业 AI 应用落地",
+  text: "主导内部智能客服 Agent 从需求调研到上线，接入售后和技术支持团队，覆盖报错诊断、审批解释和进度查询。将工单、Wiki 与 SOP 建成 RAG 知识库，完善检索阈值、来源引用和离线评测，并在内部系统中用 Mastra 实现多 Agent 编排与 SSE 流式问答。",
+};
+
+export const OA_SUPPORT_PROJECT: ProjectEntry = {
+  title: "智能OA&客服系统",
+  href: "https://github.com/c524069797/enterprise-agent-platform",
+  stack: "Java / Spring Boot / MySQL / Redis / RabbitMQ / Python / FastAPI / LangGraph / Qdrant",
+  desc: "面向内部许可证管理、审批和售后支持，智能客服已接入售后与技术支持团队。",
+  bullets: [
+    {
+      label: "许可证与审批",
+      text: "用审批状态机、乐观锁和幂等键管理许可证生成与续期，通过 RabbitMQ 解耦证书生成和通知，配合本地消息表与日终对账处理异常，重复配置时间降低 80% 以上。",
+    },
+    {
+      label: "智能客服上线",
+      text: "结合只读业务 API 和 RAG 知识库，支持审批解释、进度查询和故障诊断。覆盖 80% 以上高频咨询，平均响应从分钟级降至秒级，重复工单减少约 30%。",
+    },
+    {
+      label: "Agent 平台扩展",
+      text: "基于 LangGraph 编排检索与工具调用，验证人工审批、岗位权限、GraphRAG 和审计，以及 FastAPI 与 Spring AI 双后端的统一 API 契约。",
+    },
+  ],
+};
+
+export const BACKUP_PILOT_PROJECT: ProjectEntry = {
+  title: "BackupPilot 智能备份助手",
+  stack: "Python / LangGraph / Pydantic v2 / MCP / SQLite / zstd",
+  desc: "用自然语言发起备份、恢复和运维巡检，支持本地离线运行。",
+  bullets: [
+    {
+      label: "Agent 编排与恢复审批",
+      text: "用 LangGraph 编排意图识别、任务规划、MCP 工具调用和结果校验。恢复操作须经人工确认后执行，并校验目标路径与文件完整性。",
+    },
+    {
+      label: "备份引擎与平台接入",
+      text: "通过 BackupEngine 接入本地引擎与企业备份平台，支持去重、压缩、增量备份及多机巡检。1 GB 测试数据首次备份吞吐 84 MB/s，修改 1% 后增量备份耗时 0.7 秒。",
+    },
+    {
+      label: "运维故障诊断",
+      text: "结合 SOP 检索与规则匹配生成处置建议，将人工确认的诊断结果回流案例库，供同类故障复用。",
+    },
+  ],
 };
 
 /** 三个版本共用的个人作品列表 */

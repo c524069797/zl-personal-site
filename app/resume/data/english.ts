@@ -47,7 +47,7 @@ export const englishResume: ResumeData = {
       desc: "Developed workflows for enterprise backup, licensing, and internal tools.",
       bullets: [
         { label: "Product development", text: "Worked with backend and backup engine teams to configure jobs, track their status, and investigate failures." },
-        { label: "Internal AI support", text: "Helped build a support assistant that retrieves answers from product documents, past tickets, and internal guides." },
+        { label: "Internal AI delivery", text: "Led the rollout of an internal support agent for after-sales and technical support teams. Built a RAG knowledge base from past tickets, wikis, and SOPs, tuned retrieval thresholds, added citations and offline evaluation, and used Mastra for multi-agent orchestration and SSE streaming in the internal system." },
       ],
     },
   ],
@@ -77,8 +77,8 @@ export const englishResume: ResumeData = {
     },
     {
       title: "Jiali Code Review Agent (Jiali)",
-      stack: "Python / Ollama (qwen3.8:27b) / OpenAI-Compatible Multi-Model API / MCP / Gitea Actions / WeCom Webhook",
-      desc: "An automated static code review agent for embedded automotive C drivers, combining a 112-item engineering checklist and domain knowledge base to produce line-verified reports across CLI, MCP, and Gitea CI.",
+      stack: "Electron / Python / Ollama (qwen3.8:27b) / OpenAI-Compatible Multi-Model API / MCP / Gitea Actions / WeCom Webhook",
+      desc: "A cross-platform Electron desktop tool that runs on Windows and reviews embedded C driver code for automotive lighting. It generates reports with source line references using a 112-item engineering checklist and a domain knowledge base, with CLI, MCP, and Gitea CI entry points.",
       bullets: [
         {
           label: "Multi-model routing & cross-review architecture",
@@ -110,30 +110,31 @@ export const englishResume: ResumeData = {
     {
       title: "Intelligent OA & Customer Support Agent",
       href: "https://github.com/c524069797/enterprise-agent-platform",
-      stack: "React / Java Spring Boot / Python FastAPI / LangGraph / RAG / MySQL / Redis / RabbitMQ / Qdrant",
-      desc: "Internal system for licensing, approvals, and after-sales support, with a production customer support agent and an extended platform for approval workflows, GraphRAG, and dual backends.",
+      stack: "Java / Spring Boot / MySQL / Redis / RabbitMQ / Python / FastAPI / LangGraph / Qdrant",
+      desc: "An internal system for licensing, approvals, and after-sales support. The support agent is used by the after-sales and technical support teams.",
       bullets: [
         {
           label: "Licensing & workflow backend",
           text: "Implemented license generation, renewal, and approval state machines with optimistic locking, idempotent keys, RabbitMQ event decoupling, local outbox, and daily reconciliation, reducing repetitive configuration time by over 80%.",
         },
         {
-          label: "RAG support & agent orchestration",
-          text: "Indexed product docs, historical tickets, wikis, and SOPs with read-only business APIs; orchestrated retrieval, tool calling, SSE streaming, citations, and human handoff via LangGraph.",
+          label: "Live support agent",
+          text: "Combined read-only business APIs with RAG to explain approvals, track requests, and diagnose errors. The agent covered over 80% of high-frequency inquiries, cut response time from minutes to seconds, and reduced repetitive tickets by about 30%.",
         },
         {
-          label: "Production impact",
-          text: "Adopted by after-sales and technical support teams, covering over 80% of high-frequency inquiries, cutting response time from minutes to seconds, and reducing repetitive tickets by ~30%.",
+          label: "Agent platform extension",
+          text: "Used LangGraph to orchestrate retrieval and tool calls, and validated human approvals, role-based access, GraphRAG, audit logs, and a shared API contract for FastAPI and Spring AI backends.",
         },
       ],
     },
     {
       title: "BackupPilot",
-      stack: "React / TypeScript / Python / LangGraph / MCP",
-      desc: "A project that lets operators start and check backup jobs using plain language.",
+      stack: "Python / LangGraph / Pydantic v2 / MCP / SQLite / zstd",
+      desc: "A natural-language backup, restore, and operations assistant with offline support.",
       bullets: [
-        { label: "Task flow", text: "Used LangGraph to plan actions, call backup tools, and check results. Restore requests pause for approval before they run." },
-        { label: "Integration", text: "Connected the workflow to a local engine and an enterprise backup API. The web interface shows progress, results, and errors." },
+        { label: "Orchestration & restore approval", text: "Used LangGraph to plan tasks and call MCP tools. Restores require human approval and validate destination paths and file integrity." },
+        { label: "Backup engine & platform integration", text: "Connected the same workflow to a local engine and an enterprise backup platform. A 1 GB test reached 84 MB/s on initial backup and took 0.7 seconds for an incremental backup after a 1% change." },
+        { label: "Failure diagnosis", text: "Retrieved SOPs and matched rules to suggest fixes, then saved human-confirmed diagnoses for reuse on similar failures." },
       ],
     },
   ],

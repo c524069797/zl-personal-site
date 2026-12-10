@@ -1,12 +1,14 @@
 import type { ResumeData } from "./types";
 import {
+  BACKUP_PILOT_PROJECT,
   DEDUP_WORKFLOW,
   EMPLOYMENT_DATE,
   FILE_RESTORE_WORKFLOW,
   JIALI_EXPERIENCE,
   JIALI_PROJECTS,
+  OA_SUPPORT_PROJECT,
   OTHER_WORKS,
-  WEB_SDK_EXTENSION,
+  SCUTECH_AI_DELIVERY,
 } from "./shared";
 
 /** AI 应用 Web 版：投 Web 开发工程师（AI 方向） */
@@ -106,10 +108,7 @@ export const frontendResume: ResumeData = {
           label: "性能优化",
           text: "针对任务监控与日志场景引入增量更新、分段加载与页面拆分，解决万级长列表卡顿和首屏加载问题；长期承担线上问题定位与复杂交互故障排查。",
         },
-        {
-          label: "AI 产品交付",
-          text: "主导内部智能客服 Agent 从 0 到 1 上线，独立设计并开发对话式产品，支持多轮对话、上下文记忆、引用来源高亮和一键转人工，已接入售后与技术支持团队日常使用；同时基于 Mastra（TypeScript Agent 框架）实践多 Agent 编排与 SSE 流式问答链路。",
-        },
+        SCUTECH_AI_DELIVERY,
         {
           label: "移动端与跨端",
           text: "React Native iOS / Android 双端业务开发，覆盖导航、状态管理、登录态保持、权限与设备适配，熟悉从调试到打包发布链路。",
@@ -145,62 +144,8 @@ export const frontendResume: ResumeData = {
         FILE_RESTORE_WORKFLOW,
       ],
     },
-    {
-      title: "智能OA&客服系统",
-      href: "https://github.com/c524069797/enterprise-agent-platform",
-      stack: "React / Java Spring Boot / Python FastAPI / LangGraph / RAG / MySQL / Redis / RabbitMQ",
-      desc: "公司内部系统覆盖许可证、审批与售后支持，智能客服已接入日常工作；Agent 审批、GraphRAG 与双后端作为扩展验证能力",
-      bullets: [
-        {
-          label: "Web 前端与业务交互",
-          text: "使用 React / TypeScript 完成许可证配置表单、审批列表与详情页面，处理字段联动、表单校验、筛选分页和权限控制；在客服页面展示 SSE 流式回答、引用来源与转人工入口，结合加载、错误和重试状态完成接口联调。",
-        },
-        {
-          label: "业务管理与对话工作台",
-          text: "使用 React 实现许可证配置、审批、出货及智能客服页面；对话界面支持流式回答、来源引用、业务状态查询与转人工，重复配置时间降低 80% 以上。",
-        },
-        {
-          label: "知识与业务数据接入",
-          text: "将产品文档、历史工单、Wiki 与 SOP 构建为可检索知识库；主系统通过只读聚合 API 提供申请、审批和工单状态，支持审批解释、报错诊断与进度查询。",
-        },
-        {
-          label: "Agent 能力扩展",
-          text: "在扩展平台中实现岗位 Agent 可见范围、人工审批交互与检索证据展示，通过 Playwright 验证页面和 API 契约；后端基于 LangGraph 编排检索与工具调用。",
-        },
-        {
-          label: "落地成效",
-          text: "内部智能客服已接入售后、技术支持团队日常工作，覆盖 80% 以上高频咨询场景，平均响应从分钟级降至秒级，重复工单减少约 30%。",
-        },
-        WEB_SDK_EXTENSION,
-      ],
-    },
-    {
-      title: "BackupPilot 智能备份助手",
-      stack: "React / TypeScript / Python / LangGraph / Pydantic v2 / MCP / SQLite / zstd / Typer",
-      desc: "自然语言驱动的备份 / 恢复与企业运维智能体，已接入企业备份平台，支持本地离线运行",
-      bullets: [
-        {
-          label: "Web 任务与确认交互",
-          text: "使用 React / TypeScript 构建备份任务配置、执行进度与结果查看页面，提供恢复路径校验、覆盖风险提示和人工确认交互；根据任务状态更新操作按钮与错误提示，通过接口联调同步执行结果并处理重复提交。",
-        },
-        {
-          label: "Agent 编排与工具接入",
-          text: "基于 LangGraph 编排意图识别、规划、执行与结果校验，使用 Pydantic schema 约束 LLM 结构化输出，离线场景使用规则解析。工具函数通过 MCP Server 和 langchain @tool 适配复用；恢复操作调用 interrupt() 暂停，人工确认后恢复执行，工具层通过 confirm 参数校验确认状态。",
-        },
-        {
-          label: "备份引擎与平台接入",
-          text: "通过 BackupEngine 接口接入本地引擎与企业备份平台，使用环境变量切换实现。本地引擎采用 sha256 内容寻址去重、zstd 压缩、mtime 增量与原子写；平台适配器通过 REST 创建任务并轮询结果，结合平台数据实现多机巡检、失败诊断与容量预测。",
-        },
-        {
-          label: "恢复校验与诊断",
-          text: "恢复时逐文件校验内容完整性与目标路径，仓库采用信封加密，并通过 scrub 检查与恢复演练验证数据。运维 SOP 结合 BM25 检索与规则匹配生成诊断结果，低置信度时返回静态字典结果。",
-        },
-        {
-          label: "性能与验证",
-          text: "1GB 数据首备吞吐 84 MB/s、去重压缩 4.8x，修改 1% 数据后增量备份耗时 0.7s，加密开销约 5%；通过平台后端的 HTTP 接口验证备份、恢复与巡检流程。",
-        },
-      ],
-    },
+    OA_SUPPORT_PROJECT,
+    BACKUP_PILOT_PROJECT,
   ],
 
   otherWorks: OTHER_WORKS,

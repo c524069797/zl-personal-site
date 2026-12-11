@@ -54,7 +54,7 @@ export const englishResume: ResumeData = {
   projects: [
     {
       title: "Automotive Quotation & Functional Safety Assistant (Jiali)",
-      stack: "Python / Flask / LangGraph / Pydantic AI / FAISS / Ollama (qwen3.8:27b) / SQLite / Socket.IO",
+      stack: "Python / Flask / LangGraph / FAISS",
       desc: "An AI engineering backend for automotive LED lighting quotation and ISO 26262 functional safety compliance, covering SOR/FSR parsing, hardware costing, system block diagram generation, traceability, and compliance package export.",
       bullets: [
         {
@@ -77,7 +77,7 @@ export const englishResume: ResumeData = {
     },
     {
       title: "Jiali Code Review Agent (Jiali)",
-      stack: "Electron / Python / Ollama (qwen3.8:27b) / OpenAI-Compatible Multi-Model API / MCP / Gitea Actions / WeCom Webhook",
+      stack: "Electron / Python / Ollama",
       desc: "A cross-platform Electron desktop tool that runs on Windows and reviews embedded C driver code for automotive lighting. It generates reports with source line references using a 112-item engineering checklist and a domain knowledge base, with CLI, MCP, and Gitea CI entry points.",
       bullets: [
         {
@@ -110,7 +110,7 @@ export const englishResume: ResumeData = {
     {
       title: "Intelligent OA & Customer Support Agent",
       href: "https://github.com/c524069797/enterprise-agent-platform",
-      stack: "Java / Spring Boot / MySQL / Redis / RabbitMQ / Python / FastAPI / LangGraph / Qdrant",
+      stack: "Java / Spring Boot / MySQL / Python / FastAPI / LangGraph",
       desc: "An internal system for licensing, approvals, and after-sales support. The support agent is used by the after-sales and technical support teams.",
       bullets: [
         {
@@ -129,7 +129,7 @@ export const englishResume: ResumeData = {
     },
     {
       title: "BackupPilot",
-      stack: "Python / LangGraph / Pydantic v2 / MCP / SQLite / zstd",
+      stack: "Python / LangGraph / SQLite",
       desc: "A natural-language backup, restore, and operations assistant with offline support.",
       bullets: [
         { label: "Orchestration & restore approval", text: "Used LangGraph to plan tasks and call MCP tools. Restores require human approval and validate destination paths and file integrity." },

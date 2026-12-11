@@ -6,7 +6,8 @@ import { renderRich } from "../rich-text";
 import { RESUME_VERSIONS, resumeDataMap } from "../data";
 import type { Bullet, ResumeData, ResumeVersion } from "../data";
 import { englishResume } from "../data/english";
-import { getResumeLanguage, resumeLabels, type ResumeLanguage } from "../language";
+import { resumeLabels, type ResumeLanguage } from "../language";
+import { useResumeLanguage } from "../use-resume-language";
 
 /**
  * 打印版简历渲染器（PDF 的数据源）。
@@ -125,7 +126,7 @@ function ResumeContent({ data, template, version, language }: { data: ResumeData
             </label>
           </div>
           <div className="flex items-center gap-3">
-            <a href={isEnglish ? "/resume?lang=en" : "/resume"} className="text-sm text-cyan-600 hover:underline">
+            <a href={`/resume?lang=${language}`} className="text-sm text-cyan-600 hover:underline">
               ← {labels.backToResume}
             </a>
             <button
@@ -193,12 +194,18 @@ function ResumeContent({ data, template, version, language }: { data: ResumeData
             <p className="mb-2">{data.summary}</p>
 
             <div className="flex gap-2">
-              <span className="w-16 shrink-0 font-bold">{labels.education}</span>
+              <h3 className="w-16 shrink-0 font-bold">{labels.education}</h3>
               <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <span className="font-bold">{labels.degree}</span>
                 <span>2017.09 - 2021.06</span>
-                <SkillTag template={template}>CET-6</SkillTag>
                 <SkillTag template={template}>{labels.certificate}</SkillTag>
+              </span>
+            </div>
+
+            <div className="mt-1 flex gap-2">
+              <h3 className="w-16 shrink-0 font-bold">{labels.languages}</h3>
+              <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <SkillTag template={template}>CET-6</SkillTag>
                 <span>{labels.languageSkills}</span>
               </span>
             </div>
@@ -272,7 +279,7 @@ function ResumeContent({ data, template, version, language }: { data: ResumeData
 function PrintInner({ version }: { version: ResumeVersion }) {
   const searchParams = useSearchParams();
   const template = searchParams.get("template") || "tech";
-  const language = getResumeLanguage(searchParams.get("lang"));
+  const language = useResumeLanguage(searchParams.get("lang"));
   const data = language === "en" ? englishResume : resumeDataMap[version];
   return <ResumeContent data={data} template={template} version={version} language={language} />;
 }

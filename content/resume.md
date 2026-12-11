@@ -12,13 +12,16 @@
 - **作品集**：https://www.clczl.asia
 - **工作年限**：近 5 年 Web 开发经验（业务系统与 AI 应用）
 
-## 教育经历 / 语言能力
+## 教育背景
 
 **吉首大学**｜软件工程（本科/一批）｜2017.09 – 2021.06
 
+- **证书**：软件设计师（中级）
+
+## 语言能力
+
 - **英语**：CET-6，英文技术文档与社区内容阅读通畅
 - **日语**：具备听读能力，可阅读常见资料并理解基础交流内容
-- **证书**：软件设计师（中级）
 
 ## 专业技能
 
@@ -59,7 +62,7 @@
 
 **项目概述**：面向汽车 LED 车灯硬件方案报价与 ISO 26262 功能安全合规的 AI 工程助手，覆盖客户需求文档（SOR/FSR）解析、硬件选型核价、系统原理框图生成、需求追溯及合规文档包自动导出。
 
-**技术栈**：Python + Flask + LangGraph + Pydantic AI + FAISS + Ollama（qwen3.8:27b）+ SQLite + Socket.IO
+**技术栈**：Python + Flask + LangGraph + FAISS
 
 **核心功能**：
 
@@ -72,7 +75,7 @@
 
 **项目概述**：基于 Electron 交付跨平台桌面工具，支持在 Windows 上评审车灯嵌入式 C 驱动代码。结合 **112 条**内部检查规则与领域知识库生成带源码行号的评审报告，并提供 CLI、MCP 和 Gitea CI 入口。
 
-**技术栈**：Electron + Python + Ollama（qwen3.8:27b）+ OpenAI 兼容多模型接口 + MCP + Gitea Actions + 企业微信 Webhook
+**技术栈**：Electron + Python + Ollama
 
 **核心功能**：
 
@@ -97,7 +100,7 @@
 
 面向内部许可证管理、审批和售后支持，智能客服已接入售后与技术支持团队。
 
-**技术栈**：Java / Spring Boot + MySQL + Redis + RabbitMQ + Python / FastAPI + LangGraph + Qdrant
+**技术栈**：Java + Spring Boot + MySQL + Python + FastAPI + LangGraph
 
 GitHub（扩展验证实现）：https://github.com/c524069797/enterprise-agent-platform
 
@@ -109,7 +112,7 @@ GitHub（扩展验证实现）：https://github.com/c524069797/enterprise-agent-
 
 **项目概述**：用自然语言发起备份、恢复和运维巡检，支持本地离线运行。
 
-**技术栈**：Python + LangGraph + Pydantic v2 + MCP + SQLite + zstd
+**技术栈**：Python + LangGraph + SQLite
 
 1. **Agent 编排与恢复审批**：用 LangGraph 编排意图识别、任务规划、MCP 工具调用和结果校验。恢复操作须经人工确认后执行，并校验目标路径与文件完整性。
 2. **备份引擎与平台接入**：通过 BackupEngine 接入本地引擎与企业备份平台，支持去重、压缩、增量备份及多机巡检。1 GB 测试数据首次备份吞吐 **84 MB/s**，修改 1% 后增量备份耗时 **0.7 秒**。

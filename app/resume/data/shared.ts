@@ -20,8 +20,7 @@ export const JIALI_EXPERIENCE: ExperienceEntry = {
 export const JIALI_PROJECTS: ProjectEntry[] = [
   {
     title: "车辆报价与功能安全助手（嘉利股份）",
-    stack:
-      "Python / Flask / LangGraph / Pydantic AI / FAISS / Ollama（qwen3.8:27b） / SQLite / Socket.IO",
+    stack: "Python / Flask / LangGraph / FAISS",
     desc: "面向汽车 LED 车灯硬件方案报价与 ISO 26262 功能安全合规的 AI 工程助手，覆盖客户需求文档（SOR/FSR）解析、硬件选型核价、系统原理框图生成、需求追溯及合规文档包自动导出。",
     bullets: [
       {
@@ -44,8 +43,7 @@ export const JIALI_PROJECTS: ProjectEntry[] = [
   },
   {
     title: "嘉利代码 Review Agent（嘉利股份）",
-    stack:
-      "Electron / Python / Ollama（qwen3.8:27b） / OpenAI 兼容多模型接口 / MCP / Gitea Actions / 企业微信 Webhook",
+    stack: "Electron / Python / Ollama",
     desc: "基于 Electron 交付跨平台桌面工具，支持在 Windows 上评审车灯嵌入式 C 驱动代码。结合 112 条内部检查规则与领域知识库生成带源码行号的评审报告，并提供 CLI、MCP 和 Gitea CI 入口。",
     bullets: [
       {
@@ -86,7 +84,7 @@ export const SCUTECH_AI_DELIVERY: Bullet = {
 export const OA_SUPPORT_PROJECT: ProjectEntry = {
   title: "智能OA&客服系统",
   href: "https://github.com/c524069797/enterprise-agent-platform",
-  stack: "Java / Spring Boot / MySQL / Redis / RabbitMQ / Python / FastAPI / LangGraph / Qdrant",
+  stack: "Java / Spring Boot / MySQL / Python / FastAPI / LangGraph",
   desc: "面向内部许可证管理、审批和售后支持，智能客服已接入售后与技术支持团队。",
   bullets: [
     {
@@ -106,7 +104,7 @@ export const OA_SUPPORT_PROJECT: ProjectEntry = {
 
 export const BACKUP_PILOT_PROJECT: ProjectEntry = {
   title: "BackupPilot 智能备份助手",
-  stack: "Python / LangGraph / Pydantic v2 / MCP / SQLite / zstd",
+  stack: "Python / LangGraph / SQLite",
   desc: "用自然语言发起备份、恢复和运维巡检，支持本地离线运行。",
   bullets: [
     {

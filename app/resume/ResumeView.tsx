@@ -40,7 +40,8 @@ import { renderRich } from "./rich-text";
 import { resumeDataMap } from "./data";
 import type { Bullet, SkillIconKey } from "./data";
 import { englishResume } from "./data/english";
-import { resumeLabels, type ResumeLanguage } from "./language";
+import { resumeLabels } from "./language";
+import { useResumeLanguage } from "./use-resume-language";
 
 const template = "showcase";
 const version = "fullstack";
@@ -151,7 +152,8 @@ function MetricList({ items }: { items: ReactNode[] }) {
   return <BulletList className="resume-metric-list" items={items} />;
 }
 
-export default function ResumeView({ language }: { language: ResumeLanguage }) {
+export default function ResumeView({ languageParam }: { languageParam?: string | string[] }) {
+  const language = useResumeLanguage(languageParam);
   const [isGenerating, setIsGenerating] = useState(false);
 
   const labels = resumeLabels[language];
@@ -203,7 +205,7 @@ export default function ResumeView({ language }: { language: ResumeLanguage }) {
             <div className="resume-actions">
               <Link
                 className="resume-back-link"
-                href={isEnglish ? "/resume" : "/resume?lang=en"}
+                href={isEnglish ? "/resume?lang=zh" : "/resume?lang=en"}
                 hrefLang={isEnglish ? "zh-CN" : "en"}
                 lang={isEnglish ? "zh-CN" : "en"}
               >
@@ -251,12 +253,18 @@ export default function ResumeView({ language }: { language: ResumeLanguage }) {
               <p className="resume-overview-summary">{data.summary}</p>
 
             <div className="resume-overview-row">
-              <span className="resume-overview-label">{labels.education}</span>
+              <h3 className="resume-overview-label">{labels.education}</h3>
               <div className="resume-overview-body">
                 <span className="resume-overview-strong">{labels.degree}</span>
                 <span>2017.09 - 2021.06</span>
-                <SkillTag>CET-6</SkillTag>
                 <SkillTag>{labels.certificate}</SkillTag>
+              </div>
+            </div>
+
+            <div className="resume-overview-row">
+              <h3 className="resume-overview-label">{labels.languages}</h3>
+              <div className="resume-overview-body">
+                <SkillTag>CET-6</SkillTag>
                 <span>{labels.languageSkills}</span>
               </div>
             </div>

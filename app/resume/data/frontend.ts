@@ -121,7 +121,7 @@ export const frontendResume: ResumeData = {
     ...JIALI_PROJECTS,
     {
       title: "鼎甲迪备备份恢复系统",
-      stack: "Vue 3 / TypeScript / WebSocket / Vue 自定义网格布局 / ECharts",
+      stack: "Vue 3 / TypeScript / WebSocket",
       desc: "面向 Linux 服务器及备份一体机的企业级数据保护平台，统一管理数据库、文件与虚拟化等资源的备份恢复；负责备份恢复业务流程、任务配置、状态跟踪与后台接口联调。",
       bullets: [
         {

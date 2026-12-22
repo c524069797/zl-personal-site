@@ -1,9 +1,8 @@
 import type { ResumeData } from "./types";
 import {
   BACKUP_PILOT_PROJECT,
-  DEDUP_WORKFLOW,
+  DBACKUP_SIMPLE_PROJECT,
   EMPLOYMENT_DATE,
-  FILE_RESTORE_WORKFLOW,
   JIALI_EXPERIENCE,
   JIALI_PROJECTS,
   OA_SUPPORT_PROJECT,
@@ -14,10 +13,10 @@ import {
 /** AI 全栈版：投 AI Agent / AI 全栈 / 小团队一人多岗 */
 export const fullstackResume: ResumeData = {
   tabLabel: "AI 全栈",
-  role: "AI Agent 开发 / AI 全栈工程师",
-  meta: "本科｜近 5 年 Web 开发经验｜AI Agent 落地实践",
+  role: "AI Agent 开发工程师 / AI 全栈工程师",
+  meta: "本科｜AI Agent 工程落地｜近 5 年全栈研发经验",
   summary:
-    "具备近 5 年 Web 开发与 AI 应用落地经验，能够围绕真实业务场景完成需求拆解、知识库建设、RAG 检索、Agent 工作流编排、Web 应用与后端服务联调及上线验证。项目覆盖汽车工程 AI 助手、代码评审 Agent、备份恢复、内部管理、智能客服与 BackupPilot 智能备份助手。",
+    "专注 AI Agent 与大模型应用工程落地，覆盖多 Agent 编排、RAG 检索、Tool Calling / MCP、HITL 人工审批与离线评测观测。具备近 5 年 Web 开发与软件全流程开发协调经验，熟悉从需求拆解、方案设计、前后端联调、测试上线到持续迭代的完整交付闭环。",
 
   skillGroups: [
     {
@@ -26,53 +25,32 @@ export const fullstackResume: ResumeData = {
       skills: [
         "LangGraph",
         "Multi-Agent 编排",
-        "Tool Calling",
+        "RAG / GraphRAG",
+        "Tool Calling / MCP",
         "HITL 人工审批",
-        "RAG",
-        "Hybrid Retrieval",
-        "GraphRAG",
-        "MCP",
+        "Eval 评测与观测",
       ],
     },
     {
-      title: "后端",
+      title: "后端与部署",
       iconKey: "backend",
       skills: [
-        "Java",
-        "Spring Boot",
-        "Python",
-        "FastAPI",
-        "Node.js",
-        "MySQL",
-        "PostgreSQL",
-        "Redis",
-        "RabbitMQ",
-        "Qdrant",
-        "Docker",
+        "Python / FastAPI / Flask",
+        "Java / Spring Boot",
+        "MySQL / Redis / Qdrant",
+        "Ollama 私有化部署",
+        "Docker / CI",
       ],
     },
     {
-      title: "Web 与跨端开发",
+      title: "Web 与桌面端",
       iconKey: "frontend",
       skills: [
-        "React",
+        "React / Next.js",
         "Vue 3",
-        "Vue Router / Pinia",
-        "JavaScript",
-        "HTML5 / CSS3",
-        "Sass / SCSS",
-        "Flutter",
-        "Electron",
-        "Taro",
-        "Next.js",
         "TypeScript",
-        "Ant Design",
-        "Tailwind CSS",
-        "Three.js",
-        "WebGL",
-        "Web SDK",
-        "事件埋点",
-        "Playwright",
+        "Electron",
+        "SSE / WebSocket",
       ],
     },
   ],
@@ -100,37 +78,13 @@ export const fullstackResume: ResumeData = {
 
   projects: [
     ...JIALI_PROJECTS,
-    {
-      title: "鼎甲迪备备份恢复系统",
-      stack: "Vue 3 / TypeScript / WebSocket",
-      desc: "面向 Linux 服务器及备份一体机的企业级数据保护平台，统一管理数据库、文件与虚拟化等资源的备份恢复；负责备份恢复业务流程、任务配置、状态跟踪与后台接口联调。",
-      bullets: [
-        {
-          label: "组件能力",
-          text: "主导企业级 Vue 组件库建设，沉淀 Components / Forms / Layout / Plugins 等模块，供多条产品线复用。",
-        },
-        {
-          label: "流程抽象",
-          text: "主导备份/恢复向导框架设计与实现，基于工厂模式 + Context + Proxy 支持资源类型动态注入与跨步骤状态共享，将新增资源类型的开发周期从 2 周缩短到 2 天。",
-        },
-        {
-          label: "引擎接口协作",
-          text: "配合 C++ 备份引擎团队完成接口联调，负责管理端的任务状态、错误信息与日志展示，结合接口响应协助定位备份/恢复链路问题。",
-        },
-        {
-          label: "性能优化",
-          text: "围绕任务监控、长列表和日志展示持续做性能优化，结合增量更新、分段加载和页面拆分，显著改善复杂页面的交互体验与响应效率。",
-        },
-        DEDUP_WORKFLOW,
-        FILE_RESTORE_WORKFLOW,
-      ],
-    },
     OA_SUPPORT_PROJECT,
     BACKUP_PILOT_PROJECT,
+    DBACKUP_SIMPLE_PROJECT,
   ],
 
   otherWorks: OTHER_WORKS,
 
   advantage:
-    "参与「鼎甲迪备」企业级备份恢复产品研发，负责 Linux 环境下的任务配置、实时监控与备份引擎接口联调。主导内部智能客服 Agent 上线，用 RAG 支持售后故障诊断和进度查询，将平均响应时间从分钟级缩短至秒级。现负责车灯研发场景的 AI 应用开发，涵盖硬件报价、功能安全辅助和嵌入式 C 代码评审。",
+    "聚焦 AI Agent 工程化落地：负责汽车车灯研发场景的硬件报价、功能安全助手与嵌入式 C 代码测评 Agent 建设；主导内部智能客服 Agent 从 0 到 1 上线并演进为多 Agent 权限隔离架构。具备多年 Web 开发与软件全流程开发协调经验，能高效串联产品、前后端、测试与上线维护各环节。",
 };

@@ -2,25 +2,25 @@ import type { ResumeData } from "./types";
 
 export const englishResume: ResumeData = {
   tabLabel: "AI Full Stack",
-  role: "Full-Stack AI Engineer",
-  meta: "Enterprise software, AI applications, and workflow tools",
-  summary: "I build AI agent workflows, backend services, and web applications for engineering and operations teams. My work covers automotive quotation and functional safety tools, automated embedded C code review, enterprise backup and recovery, and internal customer support agents.",
-  advantage: "I work across requirements, implementation, integration, and testing.",
+  role: "AI Agent Engineer / Full-Stack AI Engineer",
+  meta: "AI Agent Engineering, Multi-Agent Systems, and Full-Stack Delivery",
+  summary: "AI Agent engineer with nearly 5 years of web development and end-to-end software delivery coordination experience, focused on multi-agent orchestration, RAG pipelines, tool calling/MCP, human-in-the-loop approvals, and offline evaluation.",
+  advantage: "Deliver production AI agents end-to-end across orchestration, backend APIs, evaluation, and web/desktop workspaces, backed by years of web development and full-lifecycle delivery coordination.",
   skillGroups: [
     {
       title: "AI",
       iconKey: "agent",
-      skills: ["Python", "LangGraph", "RAG", "FAISS", "Ollama", "Tool Calling", "MCP"],
+      skills: ["LangGraph", "Multi-Agent", "RAG / GraphRAG", "Tool Calling / MCP", "HITL", "Eval"],
     },
     {
-      title: "Backend",
+      title: "Backend & Deployment",
       iconKey: "backend",
-      skills: ["Flask", "FastAPI", "Java", "Spring Boot", "MySQL", "PostgreSQL", "Redis", "Docker"],
+      skills: ["Python / FastAPI / Flask", "Java / Spring Boot", "MySQL / Redis / Qdrant", "Ollama Local Deployment", "Docker / CI"],
     },
     {
-      title: "Web",
+      title: "Web & Desktop",
       iconKey: "frontend",
-      skills: ["Vue 3", "React", "Next.js", "TypeScript", "WebSocket", "Socket.IO", "Three.js"],
+      skills: ["React / Next.js", "Vue 3", "TypeScript", "Electron", "SSE / WebSocket"],
     },
   ],
   experience: [
@@ -32,7 +32,7 @@ export const englishResume: ResumeData = {
       bullets: [
         {
           label: "Quotation & functional safety assistant",
-          text: "Built SOR/FSR RAG parsing with structured fault tolerance, hybrid rule-engine and LLM BOM costing, system block diagram generation, ISO 26262 traceability, and AI observability metrics.",
+          text: "Built SOR RAG parsing with structured fault tolerance, hybrid rule-engine and LLM BOM costing, system architecture diagram generation, AI-assisted compliance documentation, and AI observability metrics.",
         },
         {
           label: "Embedded code review agent",
@@ -55,7 +55,7 @@ export const englishResume: ResumeData = {
     {
       title: "Automotive Quotation & Functional Safety Assistant (Jiali)",
       stack: "Python / Flask / LangGraph / FAISS",
-      desc: "An AI engineering backend for automotive LED lighting quotation and ISO 26262 functional safety compliance, covering SOR/FSR parsing, hardware costing, system block diagram generation, traceability, and compliance package export.",
+      desc: "An AI engineering assistant for automotive LED lighting quotation and functional safety compliance, covering SOR document parsing, hybrid costing, system architecture diagram generation, and automated compliance documentation.",
       bullets: [
         {
           label: "SOR RAG parsing & structured fault tolerance",
@@ -63,67 +63,58 @@ export const englishResume: ResumeData = {
         },
         {
           label: "Hybrid rule engine & LLM quotation architecture",
-          text: "Decoupled deterministic costing from semantic generation: Python rules query the component database for hardware selection, thermal analysis, and 100% auditable BOM pricing, while LangGraph and Pydantic AI with domain tools generate system block diagrams streamed over Socket.IO.",
+          text: "Decoupled deterministic costing from AI generation: rule engines handle hardware selection and 100% auditable BOM pricing, while LangGraph and Pydantic AI with domain tools generate system architecture diagrams streamed over Socket.IO.",
         },
         {
-          label: "ISO 26262 traceability & backend modularization",
-          text: "Built the FSR→TSR→FMEA/DFA/HSI/BOM→test script data model and traceability pipeline with dynamic RBAC, transactional audit logging, and one-click OEM compliance package export; modularized core backend packages and enabled batch test script generation.",
+          label: "AI-assisted compliance traceability & generation",
+          text: "Combined LLMs with rule templates to automate traceability and batch generation from safety requirements to FMEA risk analysis and test scripts, supporting one-click compliance package export with RBAC, audit logging, and modular delivery.",
         },
         {
           label: "AI observability & evaluation framework",
-          text: "Designed role-protected AI metrics APIs and structured telemetry covering token usage, retrieval Recall@K, and task success rate to support multi-model switching and retrieval iteration.",
+          text: "Designed AI metrics APIs and telemetry covering token usage, retrieval Recall@K, and task success rate to support multi-model switching and retrieval iteration.",
         },
       ],
     },
     {
-      title: "Jiali Code Review Agent (Jiali)",
-      stack: "Electron / Python / Ollama",
-      desc: "A cross-platform Electron desktop tool that runs on Windows and reviews embedded C driver code for automotive lighting. It generates reports with source line references using a 112-item engineering checklist and a domain knowledge base, with CLI, MCP, and Gitea CI entry points.",
+      title: "Jiali Code Evaluation & Review Agent (Jiali)",
+      stack: "Electron / React / Python / Ollama / MCP / Gitea Actions",
+      desc: "A cross-platform Electron desktop tool and automated static code evaluation/review agent for automotive embedded C drivers, combining a 112-item engineering checklist and domain knowledge base across Desktop, CLI, MCP, and Gitea CI.",
       bullets: [
         {
           label: "Multi-model routing & cross-review architecture",
           text: "Encapsulated a unified OpenAI-compatible model layer defaulting to intranet qwen3.8:27b for data privacy, while supporting risk-based routing to higher-tier models for cross-verification to reduce false positives and missed defects in complex timing logic.",
         },
         {
-          label: "Dynamic context budget & adaptive batching",
-          text: "Auto-probed the 262K context window with accurate token budgeting for adaptive batching and timeout downscaling; sped up small diffs by ~30% and kept ≤5,000-line commits timeout-free, backed by line-number anti-hallucination checks and resume support.",
+          label: "Dynamic context budget & benchmark tuning",
+          text: "Auto-probed the 262K context window with accurate token budgeting for adaptive batching and timeout downscaling; ran 4 rounds of stress tests and ablation benchmarks keeping ≤5,000-line commits timeout-free and speeding up small diffs by ~30%, backed by line-number anti-hallucination checks and resume support.",
         },
         {
           label: "Consistency governance & static prefiltering",
           text: "Combined low reasoning effort, first-turn JSON constraints, and static prefiltering to raise repeat consistency on 1,000-line commits from 81.2% to 100%, cutting reviewed items by ~35%, latency by ~20%, and peak output tokens in half with zero false negatives.",
         },
         {
-          label: "CI automation & domain disambiguation",
-          text: "Unified CLI, MCP Server, and Gitea Actions orchestration with driver diff filtering, online report archiving, and dual WeCom notifications (220ms delivery), supported by an internal glossary and pre-check hooks for static analyzers.",
+          label: "Desktop client & CI automation",
+          text: "Built an Electron + React desktop client (secure IPC and Python subprocess orchestration) sharing the core engine with CLI, MCP Server, and Gitea Actions, with driver diff filtering, online report archiving, dual WeCom notifications (220ms delivery), and intranet queue gateway pre-research.",
         },
       ],
     },
     {
-      title: "DBackup Enterprise Backup and Recovery",
-      stack: "Vue 3 / TypeScript / WebSocket",
-      desc: "A Linux-based platform for backing up and restoring files, databases, and virtual machines.",
-      bullets: [
-        { label: "Backup and restore workflows", text: "Built a shared setup wizard for different resource types. Added file selection, restore points, destination paths, and job progress tracking." },
-        { label: "Monitoring", text: "Displayed job status and errors from the backup engine. Loaded long logs in smaller batches and used logs and API responses to help investigate failures." },
-      ],
-    },
-    {
-      title: "Intelligent OA & Customer Support Agent",
+      title: "Multi-Agent Customer Support & OA Platform",
       href: "https://github.com/c524069797/enterprise-agent-platform",
-      stack: "Java / Spring Boot / MySQL / Python / FastAPI / LangGraph",
-      desc: "An internal system for licensing, approvals, and after-sales support. The support agent is used by the after-sales and technical support teams.",
+      stack: "Python / FastAPI / LangGraph (Multi-Agent) / Java / Spring Boot / RAG / GraphRAG / MySQL / Redis / RabbitMQ",
+      desc: "An enterprise licensing, approval, and multi-agent support platform deployed to after-sales and technical support teams, evolved into a Supervisor + permission-isolated sub-agent architecture.",
       bullets: [
         {
-          label: "Licensing & workflow backend",
-          text: "Implemented license generation, renewal, and approval state machines with optimistic locking, idempotent keys, RabbitMQ event decoupling, local outbox, and daily reconciliation, reducing repetitive configuration time by over 80%.",
+          label: "Multi-agent permission isolation",
+          text: "Built a LangGraph Supervisor + 3 permission-isolated vertical sub-agents: Supervisor handles 3-tier intent routing (rules → 2ms distilled model → LLM), RBAC pre-checks, and composite task decomposition; read-only Knowledge (RAG/GraphRAG) and Business Query sub-agents have zero write tools bound, isolating write actions into a dedicated High-Risk Action sub-agent against prompt injection.",
         },
         {
-          label: "Live support agent",
-          text: "Combined read-only business APIs with RAG to explain approvals, track requests, and diagnose errors. The agent covered over 80% of high-frequency inquiries, cut response time from minutes to seconds, and reduced repetitive tickets by about 30%.",
+          label: "Context isolation & pre-execution HITL",
+          text: "Split state into global SupervisorState and private subgraph states so raw retrieval chunks never pollute downstream agents; the High-Risk Action sub-agent enforces draft generation, Pydantic validation, pre-execution HITL approval pause, payload verification, dual audit logging, and MAX_STEPS circuit breaking.",
         },
         {
-          label: "Agent platform extension",
-          text: "Used LangGraph to orchestrate retrieval and tool calls, and validated human approvals, role-based access, GraphRAG, audit logs, and a shared API contract for FastAPI and Spring AI backends.",
+          label: "Production impact & workflow backend",
+          text: "Covered over 80% of high-frequency support inquiries, cutting response time from minutes to seconds and reducing repetitive tickets by ~30%; licensing approvals use state machines, optimistic locking, idempotent keys, RabbitMQ outbox, and daily reconciliation, reducing repetitive configuration time by over 80%.",
         },
       ],
     },
@@ -137,13 +128,22 @@ export const englishResume: ResumeData = {
         { label: "Failure diagnosis", text: "Retrieved SOPs and matched rules to suggest fixes, then saved human-confirmed diagnoses for reuse on similar failures." },
       ],
     },
+    {
+      title: "DBackup Enterprise Backup and Recovery",
+      stack: "Vue 3 / TypeScript / WebSocket",
+      desc: "A Linux-based enterprise data protection platform for backup/restore workflows, real-time monitoring, and engine API integration.",
+      bullets: [
+        { label: "Shared wizard & component library", text: "Built a Factory + Context + Proxy wizard framework supporting 50+ resource types (cutting onboarding time from 2 weeks to 2 days) and a 40+ component Vue library reused across product lines." },
+        { label: "Real-time monitoring & integration", text: "Built a drag-and-drop monitoring dashboard with WebSocket buffering and segmented log loading; collaborated with backend and C++ engine teams on restore and deduplication workflows." },
+      ],
+    },
   ],
   otherWorks: [
     {
-      title: "SportOracle",
-      href: "https://sport-oracle-indol.vercel.app",
-      desc: "A sports prediction and order book analysis project. Public launch is pending compliance review.",
-      linkLabel: "Project page",
+      title: "Personal Tech Blog & RAG Assistant",
+      href: "https://www.clczl.asia",
+      desc: "Personal blog and portfolio built with Next.js, Prisma, and Qdrant, featuring a live RAG Q&A assistant and AI article summarization.",
+      linkLabel: "Live Site",
     },
     {
       title: "Sports Hub",

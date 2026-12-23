@@ -86,5 +86,5 @@ export const fullstackResume: ResumeData = {
   otherWorks: OTHER_WORKS,
 
   advantage:
-    "聚焦 AI Agent 工程化落地：负责汽车车灯研发场景的硬件报价、功能安全助手与嵌入式 C 代码测评 Agent 建设；主导内部智能客服 Agent 从 0 到 1 上线并演进为多 Agent 权限隔离架构。具备多年 Web 开发与软件全流程开发协调经验，能高效串联产品、前后端、测试与上线维护各环节。",
+    "聚焦 AI Agent 工程化落地：负责汽车车灯研发场景的硬件报价、功能安全助手与嵌入式 C 代码评审 Agent 建设；主导内部智能客服 Agent 从 0 到 1 上线并演进为多 Agent 权限隔离架构。具备多年 Web 开发与软件全流程开发协调经验，能高效串联产品、前后端、测试与上线维护各环节。",
 };

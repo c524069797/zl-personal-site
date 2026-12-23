@@ -76,9 +76,9 @@ export const englishResume: ResumeData = {
       ],
     },
     {
-      title: "Code Evaluation & Review Agent",
+      title: "Code Review Agent",
       stack: "Electron / React / Python / Ollama / MCP / Gitea Actions",
-      desc: "A cross-platform Electron desktop tool and automated static code evaluation/review agent for automotive embedded C drivers, combining a 112-item engineering checklist and domain knowledge base across Desktop, CLI, MCP, and Gitea CI.",
+      desc: "A cross-platform Electron desktop tool and automated static code review agent for automotive embedded C drivers, combining a 112-item engineering checklist and domain knowledge base across Desktop, CLI, MCP, and Gitea CI.",
       bullets: [
         {
           label: "Multi-model routing & cross-review architecture",

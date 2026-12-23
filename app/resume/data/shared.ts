@@ -42,9 +42,9 @@ export const JIALI_PROJECTS: ProjectEntry[] = [
     ],
   },
   {
-    title: "代码测评与评审 Agent",
+    title: "代码评审 Agent",
     stack: "Electron / React / Python / Ollama / MCP / Gitea Actions",
-    desc: "面向嵌入式车灯 C 驱动与代码提交的自动化静态测评与评审 Agent，基于 Electron 交付跨平台桌面工具，结合 112 条企业避坑 Checklist 与领域知识库生成带源码行号证据的评审报告，复用在桌面端、CLI、MCP 与 Gitea CI 入口。",
+    desc: "面向嵌入式车灯 C 驱动与代码提交的自动化代码评审 Agent，基于 Electron 交付跨平台桌面工具，结合 112 条企业避坑 Checklist 与领域知识库生成带源码行号证据的评审报告，复用在桌面端、CLI、MCP 与 Gitea CI 入口。",
     bullets: [
       {
         label: "多模型协同与路由评审架构",

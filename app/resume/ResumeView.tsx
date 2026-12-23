@@ -69,8 +69,6 @@ const skillIcons: Record<string, ReactNode> = {
 const CONTACTS = {
   phone: "158-7444-2813",
   email: "chenzhuo995@gmail.com",
-  github: "github.com/c524069797",
-  githubUrl: "https://github.com/c524069797",
   site: "clczl.asia",
   siteUrl: "https://www.clczl.asia",
 };
@@ -236,9 +234,6 @@ export default function ResumeView({ languageParam }: { languageParam?: string |
                 <ContactItem icon={<Phone size={12} />}>{CONTACTS.phone}</ContactItem>
                 <ContactItem href={`mailto:${CONTACTS.email}`} icon={<Mail size={12} />}>
                   {CONTACTS.email}
-                </ContactItem>
-                <ContactItem href={CONTACTS.githubUrl} icon={<Github size={12} />}>
-                  {CONTACTS.github}
                 </ContactItem>
                 <ContactItem href={CONTACTS.siteUrl} icon={<Globe2 size={12} />}>
                   {CONTACTS.site}

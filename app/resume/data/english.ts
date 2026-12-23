@@ -53,7 +53,7 @@ export const englishResume: ResumeData = {
   ],
   projects: [
     {
-      title: "Automotive Quotation & Functional Safety Assistant (Jiali)",
+      title: "Automotive Quotation & Functional Safety Assistant",
       stack: "Python / Flask / LangGraph / FAISS",
       desc: "An AI engineering assistant for automotive LED lighting quotation and functional safety compliance, covering SOR document parsing, hybrid costing, system architecture diagram generation, and automated compliance documentation.",
       bullets: [
@@ -76,7 +76,7 @@ export const englishResume: ResumeData = {
       ],
     },
     {
-      title: "Jiali Code Evaluation & Review Agent (Jiali)",
+      title: "Code Evaluation & Review Agent",
       stack: "Electron / React / Python / Ollama / MCP / Gitea Actions",
       desc: "A cross-platform Electron desktop tool and automated static code evaluation/review agent for automotive embedded C drivers, combining a 112-item engineering checklist and domain knowledge base across Desktop, CLI, MCP, and Gitea CI.",
       bullets: [
@@ -100,7 +100,6 @@ export const englishResume: ResumeData = {
     },
     {
       title: "Multi-Agent Customer Support & OA Platform",
-      href: "https://github.com/c524069797/enterprise-agent-platform",
       stack: "Python / FastAPI / LangGraph (Multi-Agent) / Java / Spring Boot / RAG / GraphRAG / MySQL / Redis / RabbitMQ",
       desc: "An enterprise licensing, approval, and multi-agent support platform deployed to after-sales and technical support teams, evolved into a Supervisor + permission-isolated sub-agent architecture.",
       bullets: [
@@ -144,12 +143,6 @@ export const englishResume: ResumeData = {
       href: "https://www.clczl.asia",
       desc: "Personal blog and portfolio built with Next.js, Prisma, and Qdrant, featuring a live RAG Q&A assistant and AI article summarization.",
       linkLabel: "Live Site",
-    },
-    {
-      title: "Sports Hub",
-      href: "https://github.com/c524069797/sports-hub-extension",
-      desc: "A Chrome extension for NBA, football, and esports schedules.",
-      linkLabel: "GitHub",
     },
   ],
 };

@@ -16,7 +16,7 @@ import { useResumeLanguage } from "../use-resume-language";
  * 与在线简历页同源——改数据层，网站和 PDF 一起变。
  */
 
-const CONTACTS = ["158-7444-2813", "chenzhuo995@gmail.com", "github.com/c524069797", "clczl.asia"];
+const CONTACTS = ["158-7444-2813", "chenzhuo995@gmail.com", "clczl.asia"];
 
 const VERSION_LABELS: Record<ResumeVersion, string> = {
   fullstack: "AI 全栈",

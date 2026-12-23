@@ -8,7 +8,6 @@
 - **手机**：15874442813
 - **邮箱**：chenzhuo995@gmail.com
 - **期望城市**：广州 / 深圳 / 上海
-- **GitHub**：https://github.com/c524069797
 - **作品集**：https://www.clczl.asia
 - **工作年限**：近 5 年 Web 开发经验（业务系统与 AI 应用）
 
@@ -55,7 +54,7 @@
 
 ## 项目经历
 
-### 车辆报价与功能安全助手（嘉利股份）
+### 车辆报价与功能安全助手
 
 **项目概述**：面向汽车 LED 车灯硬件方案报价与功能安全合规的 AI 工程助手，覆盖客户需求文档（SOR）智能解析、规则与 LLM 混合核价、系统架构图生成及合规文档自动导出。
 
@@ -68,7 +67,7 @@
 3. **AI 驱动的合规追溯与文档生成**：围绕功能安全合规流程，利用大模型结合规则模板实现从安全需求到风险分析（FMEA）与定制测试脚本的自动化追溯和批量生成，支持按规范一键导出标准文档包，配套权限校验、操作审计与工程模块化交付。
 4. **AI 可观测性与评测体系**：设计 AI 指标统计接口与调用埋点方案，围绕 Token 消耗、检索命中率（Recall@K）与任务成功率建立监控口径，支撑后续多模型切换与检索质量迭代。
 
-### 嘉利代码测评（评审）Agent（嘉利股份）
+### 代码测评（评审）Agent
 
 **项目概述**：面向嵌入式车灯 C 驱动与代码提交的自动化静态测评/评审 Agent，基于 Electron 交付跨平台桌面工具，结合 **112 条**内部检查规则与领域知识库生成带源码行号证据的评审报告，统一复用在桌面端、CLI、MCP 与 Gitea CI 入口。
 
@@ -86,8 +85,6 @@
 面向企业许可证管理、审批与售后支持的多 Agent 协作平台，智能客服已接入售后与技术支持团队日常工作，并基于 LangGraph 演进为 Supervisor + 权限隔离垂直子 Agent 架构。
 
 **技术栈**：Python + FastAPI + LangGraph（Multi-Agent）+ Java + Spring Boot + RAG / GraphRAG + MySQL + Redis + RabbitMQ
-
-GitHub（扩展验证实现）：https://github.com/c524069797/enterprise-agent-platform
 
 - **Multi-Agent 权限隔离架构**：基于 LangGraph 构建 **Supervisor + 3 个权限隔离垂直子 Agent**——主控 Supervisor 负责三级意图路由（规则 → 2ms 蒸馏小模型 → LLM）、RBAC 前置校验与复合任务拆解；下层拆分为**只读知识问答子 Agent**（RAG / GraphRAG）、**只读业务查询子 Agent**（聚合 API）与**高危操作子 Agent**（独立挂载建单/发邮件写工具），在代码装配层物理隔离读写工具，防范 Prompt 注入越权与工具误选。
 - **上下文隔离与写前 HITL 预审批**：将状态拆分为全局协调 State 与子图私有 State，原始检索片段在子图内消化仅回传精简摘要与引用；高危操作子 Agent 强制执行“动作草稿 → Pydantic 校验 → HITL 人工审批挂起 → 载荷核验后执行并落双审计”，配合 `MAX_STEPS` 熔断与 `agent_trace` 观测。
@@ -117,7 +114,6 @@ GitHub（扩展验证实现）：https://github.com/c524069797/enterprise-agent-
 更多项目可见作品集：https://www.clczl.asia
 
 1. **个人技术博客与 RAG 问答站**：基于 Next.js + Prisma + Qdrant 独立开发部署的个人站点，内置「问博客」RAG 知识库问答助手与 AI 文章摘要。在线访问：https://www.clczl.asia
-2. **Sports Hub 浏览器插件**：聚合 NBA、足球、电竞赛事信息的 Chrome Extension。GitHub：https://github.com/c524069797/sports-hub-extension
 
 ## 个人优势
 

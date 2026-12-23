@@ -19,7 +19,7 @@ export const JIALI_EXPERIENCE: ExperienceEntry = {
 
 export const JIALI_PROJECTS: ProjectEntry[] = [
   {
-    title: "车辆报价与功能安全助手（嘉利股份）",
+    title: "车辆报价与功能安全助手",
     stack: "Python / Flask / LangGraph / FAISS",
     desc: "面向汽车 LED 车灯硬件方案报价与功能安全合规的 AI 工程助手，覆盖客户需求文档（SOR）智能解析、规则与 LLM 混合核价、系统架构图生成及合规文档自动导出。",
     bullets: [
@@ -42,7 +42,7 @@ export const JIALI_PROJECTS: ProjectEntry[] = [
     ],
   },
   {
-    title: "嘉利代码测评（评审）Agent（嘉利股份）",
+    title: "代码测评（评审）Agent",
     stack: "Electron / React / Python / Ollama / MCP / Gitea Actions",
     desc: "面向嵌入式车灯 C 驱动与代码提交的自动化静态测评/评审 Agent，基于 Electron 交付跨平台桌面工具，结合 112 条企业避坑 Checklist 与领域知识库生成带源码行号证据的评审报告，统一复用在桌面端、CLI、MCP 与 Gitea CI 入口。",
     bullets: [
@@ -83,7 +83,6 @@ export const SCUTECH_AI_DELIVERY: Bullet = {
 
 export const OA_SUPPORT_PROJECT: ProjectEntry = {
   title: "多 Agent 智能客服与 OA 平台",
-  href: "https://github.com/c524069797/enterprise-agent-platform",
   stack: "Python / FastAPI / LangGraph（Multi-Agent）/ Java / Spring Boot / RAG / GraphRAG / MySQL / Redis / RabbitMQ",
   desc: "面向企业许可证管理、审批与售后支持的多 Agent 协作平台，智能客服已接入日常工作，并基于 LangGraph 演进为 Supervisor + 权限隔离垂直子 Agent 架构。",
   bullets: [
@@ -145,12 +144,6 @@ export const OTHER_WORKS: OtherWork[] = [
     href: "https://www.clczl.asia",
     desc: "基于 Next.js + Prisma + Qdrant 独立开发部署的个人站点，内置「问博客」RAG 知识库问答助手与 AI 文章摘要。",
     linkLabel: "在线访问",
-  },
-  {
-    title: "Sports Hub 浏览器插件",
-    href: "https://github.com/c524069797/sports-hub-extension",
-    desc: "聚合 NBA、足球、电竞赛事信息的 Chrome Extension。",
-    linkLabel: "GitHub",
   },
 ];
 

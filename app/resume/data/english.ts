@@ -43,7 +43,7 @@ export const englishResume: ResumeData = {
     {
       company: "Guangzhou Scutech Computer Technology Co., Ltd.",
       date: "Jul 2021 - Jun 2026",
-      role: "Web Software Engineer",
+      role: "Web Software Engineer / AI Agent Engineer",
       desc: "Developed workflows for enterprise backup, licensing, and internal tools.",
       bullets: [
         { label: "Product development", text: "Worked with backend and backup engine teams to configure jobs, track their status, and investigate failures." },

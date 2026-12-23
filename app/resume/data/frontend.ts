@@ -59,7 +59,7 @@ export const frontendResume: ResumeData = {
     {
       company: "广州鼎甲计算机科技有限公司",
       date: EMPLOYMENT_DATE,
-      role: "Web 软件工程师",
+      role: "Web 软件工程师 / AI Agent 开发工程师",
       desc: "负责企业级备份软件、许可证与内部综合管理系统、数据可视化监控大屏等核心产品的 Web 架构与开发，支撑 50+ 资源类型接入与多条产品线协同。",
       bullets: [
         {

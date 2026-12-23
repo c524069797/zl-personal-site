@@ -60,7 +60,7 @@ export const fullstackResume: ResumeData = {
     {
       company: "广州鼎甲计算机科技有限公司",
       date: EMPLOYMENT_DATE,
-      role: "Web 软件工程师（兼 AI Agent 开发）",
+      role: "Web 软件工程师 / AI Agent 开发工程师",
       desc: "负责企业级备份软件、许可证与内部综合管理系统等核心业务模块建设，同时主导 AI Agent 与 RAG 能力在真实业务中的落地，覆盖需求分析、系统设计、Web 应用与服务实现及上线运营。",
       bullets: [
         SCUTECH_AI_DELIVERY,

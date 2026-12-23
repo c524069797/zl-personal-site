@@ -59,7 +59,7 @@ export const backendResume: ResumeData = {
     {
       company: "广州鼎甲计算机科技有限公司",
       date: EMPLOYMENT_DATE,
-      role: "Web 软件工程师（业务后端 + AI Agent 开发）",
+      role: "Web 软件工程师 / AI Agent 开发工程师",
       desc: "负责企业级备份软件、许可证与内部综合管理系统等核心业务模块的后端设计与实现，后期主导 AI Agent 与 RAG 能力在真实业务中的落地。",
       bullets: [
         SCUTECH_AI_DELIVERY,

@@ -178,7 +178,7 @@ const translations = {
       exp0Company: 'Zhejiang Jiali (Lishui) Industrial Co., Ltd.',
       exp0Desc: 'Build AI engineering applications and agent systems for automotive lighting R&D, covering hardware quotation, ISO 26262 functional safety compliance, and automated embedded C driver code review.',
       exp1Period: 'Jul 2021 - Jun 2026',
-      exp1Title: 'Web Software Engineer',
+      exp1Title: 'Web Software Engineer / AI Agent Engineer',
       exp1Company: 'Scutech (Guangzhou Dingjia Computer Technology Co., Ltd.)',
       exp1Desc: 'Contributed to enterprise backup and recovery products, developing business workflows, task configuration and real-time monitoring. Collaborated with backend and engine teams on API integration, testing and troubleshooting, and led the internal customer support AI Agent from 0 to 1 into production.',
     },

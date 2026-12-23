@@ -178,7 +178,7 @@ const translations = {
       exp0Company: '浙江嘉利（麗水）工業股份有限公司',
       exp0Desc: '負責汽車車燈研發場景的 AI 工程應用與 Agent 系統建設，涵蓋硬體方案報價、ISO 26262 功能安全合規助手及嵌入式 C 驅動自動化代碼評審 Agent 的架構設計與落地。',
       exp1Period: '2021.07 - 2026.06',
-      exp1Title: 'Web 軟體工程師',
+      exp1Title: 'Web 軟體工程師 / AI Agent 開發工程師',
       exp1Company: 'Scutech（廣州鼎甲計算機科技有限公司）',
       exp1Desc: '參與企業級備份恢復產品研發，負責備份恢復業務流程、任務配置與即時監控，配合後台及引擎團隊完成介面聯調、測試和問題排查；主導內部管理系統智能客服 Agent 從 0 到 1 上線落地。',
     },

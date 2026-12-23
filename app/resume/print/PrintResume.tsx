@@ -37,9 +37,9 @@ function printUrl(version: ResumeVersion, template: string, language: ResumeLang
 
 function SkillTag({ children, template }: { children: React.ReactNode; template: string }) {
   const styles: Record<string, string> = {
-    tech: "rounded border border-cyan-200 bg-cyan-50 px-2 py-0.5 text-[11px] text-cyan-700",
-    card: "rounded-md border border-gray-200 bg-white px-2 py-0.5 text-[11px] text-gray-700 shadow-sm",
-    navy: "rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] text-indigo-700",
+    tech: "inline-flex items-center rounded border border-cyan-200 bg-cyan-50 px-2 py-0.5 text-[11px] leading-tight text-cyan-700",
+    card: "inline-flex items-center rounded-md border border-gray-200 bg-white px-2 py-0.5 text-[11px] leading-tight text-gray-700 shadow-sm",
+    navy: "inline-flex items-center rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] leading-tight text-indigo-700",
   };
   return <span className={styles[template] || styles.tech}>{children}</span>;
 }
@@ -98,6 +98,7 @@ function ResumeContent({ data, template, version, language }: { data: ResumeData
   const expDesc = isEnglish ? "mt-0.5 text-xs text-gray-700" : "text-[11px] text-gray-500 mt-0.5";
   const expList = `mt-1 list-disc space-y-0.5 pl-4 leading-relaxed text-gray-800 ${isEnglish ? "text-xs" : "text-[11px]"}`;
   const techStack = isEnglish ? "text-[11px] font-semibold text-gray-600" : isNavy ? "text-[10px] text-indigo-400 font-semibold" : "text-[10px] text-gray-400 font-semibold";
+  const overviewLabelClass = `${isEnglish ? "w-32" : "w-20"} shrink-0 whitespace-nowrap font-bold`;
 
   return (
     <div className={`bg-white ${textMain}`} lang={isEnglish ? "en" : "zh-CN"} data-resume-language={language}>
@@ -193,8 +194,8 @@ function ResumeContent({ data, template, version, language }: { data: ResumeData
             )}
             <p className="mb-2">{data.summary}</p>
 
-            <div className="flex gap-2">
-              <h3 className="w-16 shrink-0 font-bold">{labels.education}</h3>
+            <div className="flex items-center gap-2">
+              <h3 className={overviewLabelClass}>{labels.education}</h3>
               <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <span className="font-bold">{labels.degree}</span>
                 <span>2017.09 - 2021.06</span>
@@ -202,8 +203,8 @@ function ResumeContent({ data, template, version, language }: { data: ResumeData
               </span>
             </div>
 
-            <div className="mt-1 flex gap-2">
-              <h3 className="w-16 shrink-0 font-bold">{labels.languages}</h3>
+            <div className="mt-1 flex items-center gap-2">
+              <h3 className={overviewLabelClass}>{labels.languages}</h3>
               <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <SkillTag template={template}>CET-6</SkillTag>
                 <span>{labels.languageSkills}</span>
@@ -212,8 +213,8 @@ function ResumeContent({ data, template, version, language }: { data: ResumeData
 
             <div className="mt-1 space-y-1">
               {data.skillGroups.map((g) => (
-                <div className="flex gap-2" key={g.title}>
-                  <span className="w-16 shrink-0 font-bold">{g.title}</span>
+                <div className="flex items-baseline gap-2" key={g.title}>
+                  <span className={overviewLabelClass}>{g.title}</span>
                   <span>{g.skills.join(labels.listSeparator)}</span>
                 </div>
               ))}

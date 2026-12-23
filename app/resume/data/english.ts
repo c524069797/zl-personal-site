@@ -100,16 +100,16 @@ export const englishResume: ResumeData = {
     },
     {
       title: "Multi-Agent Customer Support & OA Platform",
-      stack: "Python / FastAPI / LangGraph (Multi-Agent) / Java / Spring Boot / RAG / GraphRAG / MySQL / Redis / RabbitMQ",
-      desc: "An enterprise licensing, approval, and multi-agent support platform deployed to after-sales and technical support teams, evolved into a Supervisor + permission-isolated sub-agent architecture.",
+      stack: "Python / FastAPI / LangGraph / Java / Spring Boot / RAG / GraphRAG / MySQL / Redis / RabbitMQ",
+      desc: "An enterprise licensing, approval, and multi-agent support platform deployed to after-sales and technical support teams, structured as a Supervisor with permission-isolated vertical sub-agents.",
       bullets: [
         {
           label: "Multi-agent permission isolation",
-          text: "Built a LangGraph Supervisor + 3 permission-isolated vertical sub-agents: Supervisor handles 3-tier intent routing (rules → 2ms distilled model → LLM), RBAC pre-checks, and composite task decomposition; read-only Knowledge (RAG/GraphRAG) and Business Query sub-agents have zero write tools bound, isolating write actions into a dedicated High-Risk Action sub-agent against prompt injection.",
+          text: "Built a LangGraph Supervisor coordinating 3 vertical sub-agents. The Supervisor handles 3-tier intent routing across rules, a 2ms distilled classifier, and an LLM, alongside RBAC checks and composite task routing; read-only Knowledge and Business Query sub-agents bind zero write tools, isolating write actions into a dedicated High-Risk Action sub-agent to prevent prompt injection.",
         },
         {
           label: "Context isolation & pre-execution HITL",
-          text: "Split state into global SupervisorState and private subgraph states so raw retrieval chunks never pollute downstream agents; the High-Risk Action sub-agent enforces draft generation, Pydantic validation, pre-execution HITL approval pause, payload verification, dual audit logging, and MAX_STEPS circuit breaking.",
+          text: "Separated global state from private subgraph states so raw retrieval chunks stay inside the sub-agent and only concise summaries with citations return upward. High-risk write actions generate a Pydantic-validated draft, pause for human approval, verify payload consistency before execution, and write dual audit logs with step circuit breaking.",
         },
         {
           label: "Production impact & workflow backend",

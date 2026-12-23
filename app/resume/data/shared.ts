@@ -8,11 +8,11 @@ export const JIALI_EXPERIENCE: ExperienceEntry = {
   bullets: [
     {
       label: "AI 报价与功能安全助手",
-      text: "负责客户需求文档（SOR）RAG 解析与结构化容错、规则引擎与 LLM 混合核价、系统架构图生成，以及基于 AI 的合规文档追溯与批量导出；建立 AI 可观测性与评测指标体系。",
+      text: "负责客户 SOR 文档 RAG 解析与结构化容错、规则引擎与 LLM 混合核价、系统架构图生成，以及基于 AI 的合规文档追溯与批量导出；建立 AI 可观测性与评测指标体系。",
     },
     {
-      label: "嵌入式代码 Review Agent",
-      text: "主导面向车灯 C 驱动的自动化代码静态评审 Agent，落地多模型协同路由、动态上下文分批、一致性治理与静态前置预筛，统一 CLI、MCP Server 与 Gitea CI 入口并接入企业微信通知闭环。",
+      label: "嵌入式代码评审 Agent",
+      text: "主导面向车灯 C 驱动的自动化代码静态评审 Agent，落地多模型协同路由、动态上下文分批、一致性治理与静态前置预筛，统一桌面端、CLI、MCP Server 与 Gitea CI 入口并接入企业微信通知闭环。",
     },
   ],
 };
@@ -21,11 +21,11 @@ export const JIALI_PROJECTS: ProjectEntry[] = [
   {
     title: "车辆报价与功能安全助手",
     stack: "Python / Flask / LangGraph / FAISS",
-    desc: "面向汽车 LED 车灯硬件方案报价与功能安全合规的 AI 工程助手，覆盖客户需求文档（SOR）智能解析、规则与 LLM 混合核价、系统架构图生成及合规文档自动导出。",
+    desc: "面向汽车 LED 车灯硬件方案报价与功能安全合规的 AI 工程助手，覆盖客户 SOR 文档智能解析、规则与 LLM 混合核价、系统架构图生成及合规文档自动导出。",
     bullets: [
       {
         label: "SOR 文档 RAG 解析与结构化容错",
-        text: "按 MCU、供电、功能安全等 7 类业务维度定向检索 FAISS 向量索引并跨类去重，调用大模型以零温度抽取结构化字段并附原文溯源；在解析层结合代码围栏剥离、状态机引号修复与白名单匹配收敛异常输出，提升参数提取稳定性。",
+        text: "按 MCU、供电、功能安全等 7 类业务维度定向检索 FAISS 向量索引并跨类去重，调用大模型以零温度抽取结构化字段并附原文溯源；解析层结合代码围栏剥离、状态机引号修复与白名单匹配收敛异常输出，提升参数提取稳定性。",
       },
       {
         label: "规则引擎与 LLM 混合报价架构",
@@ -33,26 +33,26 @@ export const JIALI_PROJECTS: ProjectEntry[] = [
       },
       {
         label: "AI 驱动的合规追溯与文档生成",
-        text: "围绕功能安全合规流程，利用大模型结合规则模板实现从安全需求到风险分析（FMEA）与定制测试脚本的自动化追溯和批量生成，支持按规范一键导出标准文档包，配套权限校验、操作审计与工程模块化交付。",
+        text: "围绕功能安全合规流程，利用大模型结合规则模板实现从安全需求到 FMEA 风险分析与定制测试脚本的自动化追溯和批量生成，支持按规范一键导出标准文档包，配套权限校验、操作审计与工程模块化交付。",
       },
       {
         label: "AI 可观测性与评测体系",
-        text: "设计 AI 指标统计接口与调用埋点方案，围绕 Token 消耗、检索命中率（Recall@K）与任务成功率建立监控口径，支撑后续多模型切换与检索质量迭代。",
+        text: "设计 AI 指标统计接口与调用埋点方案，围绕 Token 消耗、Recall@K 检索命中率与任务成功率建立监控口径，支撑后续多模型切换与检索质量迭代。",
       },
     ],
   },
   {
-    title: "代码测评（评审）Agent",
+    title: "代码测评与评审 Agent",
     stack: "Electron / React / Python / Ollama / MCP / Gitea Actions",
-    desc: "面向嵌入式车灯 C 驱动与代码提交的自动化静态测评/评审 Agent，基于 Electron 交付跨平台桌面工具，结合 112 条企业避坑 Checklist 与领域知识库生成带源码行号证据的评审报告，统一复用在桌面端、CLI、MCP 与 Gitea CI 入口。",
+    desc: "面向嵌入式车灯 C 驱动与代码提交的自动化静态测评与评审 Agent，基于 Electron 交付跨平台桌面工具，结合 112 条企业避坑 Checklist 与领域知识库生成带源码行号证据的评审报告，复用在桌面端、CLI、MCP 与 Gitea CI 入口。",
     bullets: [
       {
         label: "多模型协同与路由评审架构",
-        text: "基于 OpenAI 兼容协议封装统一模型调用层，默认运行在内网 qwen3.8:27b 保障代码不出域，同时支持按变更风险等级路由至高阶模型进行交叉复核，降低单一模型在复杂时序与跨函数逻辑上的误报与漏报。",
+        text: "基于 OpenAI 兼容协议封装统一模型调用层，默认运行在内网 qwen3.8:27b 保障代码不出域，按变更风险等级路由至高阶模型进行交叉复核，降低单一模型在复杂时序与跨函数逻辑上的误报与漏报。",
       },
       {
         label: "动态上下文预算与多轮压测调优",
-        text: "自动探测模型上下文窗口（262K）并估算 Token 消耗，实现按补丁规模动态分批与超时自动缩批；完成 4 轮对照压测与无知识库消融实验，验证 ≤5,000 行大提交稳定零超时，小提交整批直发较固定分批提速约 30%，辅以源码行号防幻觉校验与断点续跑。",
+        text: "自动探测 262K 上下文窗口并估算 Token 消耗，按补丁规模动态分批与超时自动缩批；完成 4 轮对照压测与无知识库消融实验，验证 ≤5,000 行大提交稳定零超时，小提交整批直发较固定分批提速约 30%，辅以源码行号防幻觉校验与断点续跑。",
       },
       {
         label: "一致性治理与静态前置预筛",
@@ -60,7 +60,7 @@ export const JIALI_PROJECTS: ProjectEntry[] = [
       },
       {
         label: "跨平台桌面端与 CI 自动化闭环",
-        text: "基于 Electron + React 封装桌面客户端（IPC 安全通信与 Python 子进程调度），统一 CLI、MCP Server 与 Gitea Actions 编排逻辑，支持驱动 diff 过滤、报告归档、企业微信双消息推送（220ms 送达）及内网并发排队机制预研。",
+        text: "基于 Electron + React 封装跨平台桌面端，通过安全 IPC 调度 Python 评审内核，统一 CLI、MCP Server 与 Gitea Actions 编排逻辑，支持驱动 diff 过滤、报告归档、企业微信 220ms 实时推送及内网并发排队机制预研。",
       },
     ],
   },
@@ -83,20 +83,20 @@ export const SCUTECH_AI_DELIVERY: Bullet = {
 
 export const OA_SUPPORT_PROJECT: ProjectEntry = {
   title: "多 Agent 智能客服与 OA 平台",
-  stack: "Python / FastAPI / LangGraph（Multi-Agent）/ Java / Spring Boot / RAG / GraphRAG / MySQL / Redis / RabbitMQ",
-  desc: "面向企业许可证管理、审批与售后支持的多 Agent 协作平台，智能客服已接入日常工作，并基于 LangGraph 演进为 Supervisor + 权限隔离垂直子 Agent 架构。",
+  stack: "Python / FastAPI / LangGraph / Java / Spring Boot / RAG / GraphRAG / MySQL / Redis / RabbitMQ",
+  desc: "面向企业许可证管理、审批与售后支持的多 Agent 协作平台，智能客服已接入日常工作，并基于 LangGraph 演进为 Supervisor 与权限隔离垂直子 Agent 架构。",
   bullets: [
     {
       label: "Multi-Agent 权限隔离架构",
-      text: "基于 LangGraph 构建 Supervisor + 3 个权限隔离垂直子 Agent：主控 Supervisor 负责三级意图路由（规则 → 2ms 蒸馏小模型 → LLM）、RBAC 前置校验与复合任务拆解；下层拆分为只读知识问答子 Agent（RAG / GraphRAG）、只读业务查询子 Agent（聚合 API）与高危操作子 Agent（独立挂载建单/发邮件写工具），物理隔离读写工具以防范 Prompt 注入越权与工具误选。",
+      text: "基于 LangGraph 搭建 Supervisor 主控与 3 个垂直子 Agent。主控负责规则、2ms 蒸馏小模型与大模型三级意图路由、RBAC 权限校验及复合任务拆解；下层拆分为只读知识问答、只读业务查询与高危写操作三个子图，只读节点不绑定写工具，从代码层防范 Prompt 注入越权与工具误选。",
     },
     {
       label: "上下文隔离与写前 HITL 预审批",
-      text: "将状态拆分为全局协调 State 与子图私有 State，原始检索片段在子图内消化仅回传精简摘要与引用；高危操作子 Agent 强制执行“动作草稿 → Pydantic 校验 → HITL 人工审批挂起 → 载荷核验后执行并落双审计”，配合 MAX_STEPS 熔断与 agent_trace 观测。",
+      text: "全局状态与子图私有状态分层隔离，原始检索片段在子图内消化，仅回传精简摘要与来源引用。高危写操作先生成经 Pydantic 校验的动作草稿并挂起人工审批，确认通过且核验载荷一致后再执行并写双审计日志，配合步数熔断与链路轨迹观测。",
     },
     {
       label: "线上客服与业务流程成效",
-      text: "内部智能客服已接入售后与技术支持团队，覆盖 80% 以上高频咨询，平均响应从分钟级降至秒级、重复工单减少约 30%；许可证审批采用状态机、乐观锁、幂等键及 RabbitMQ + 本地消息表 + 日终对账，重复配置时间降低 80% 以上。",
+      text: "内部智能客服已接入售后与技术支持团队，覆盖 80% 以上高频咨询，平均响应从分钟级降至秒级、重复工单减少约 30%；许可证审批采用状态机、乐观锁、幂等键及 RabbitMQ 本地消息表与日终对账，重复配置时间降低 80% 以上。",
     },
   ],
 };
